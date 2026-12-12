@@ -83,8 +83,8 @@ BillPro/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/BillPro.git
-   cd BillPro
+   git clone https://github.com/devadathmb/BillPro-WPF.git
+   cd BillPro-WPF
    ```
 2. Create `BillPro/secrets.local.json` (this file is git-ignored) using `secrets.example.json` as a template:
    ```json
@@ -107,4 +107,4 @@ BillPro/
 
 ## Author
 
-**Devadath MB** · [GitHub](https://github.com/<your-username>)
+**Devadath MB** · [GitHub](https://github.com/devadathmb)
